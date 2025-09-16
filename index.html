@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Solutions</title>
+
+    <!-- css er link -->
+     <link rel="stylesheet" href="style/style.css">
+
+    <!-- favicon link  -->
+    <link rel="icon" type="image/x-icon" href="/favicon/law.png">
+
+    <!-- font style cdn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,
+    wght@0,400..800;1,400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,
+    700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+        .eb-garamond-font {
+            font-family: "EB Garamond", serif;
+        } 
+        .poppins-font {
+            font-family: "Poppins", sans-serif;
+        }       
+    </style>
+
+    <!-- Daisy ui style cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+
+    <!-- tailwind design custom CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'my-custom-blue': '#123456',
+                        'legal-color': '#B68C5A',  
+                        
+                    }
+                }
+            }
+        }
+    </script>
+
+
+    <!-- tailwind style cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="poppins-font">
+
+    <header class="lg:mx-35" >
+        <div class="navbar">
+            <div class="navbar-start">
+                <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                </div>
+                <ul
+                    tabindex="0"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                    <li><a class="text-gray-500 ">Home</a></li>
+                    <li><a class="text-gray-500 ">Services</a></li>
+                    <li><a class="text-gray-500 ">Cases</a></li>
+                    <li><a class="text-gray-500 ">Blog</a></li>
+                    <li><a class="text-gray-500 ">Contact Us</a></li>
+                </ul>
+                </div>
+                <a class=""><img class="w-35" src="images/logo2.png" alt=""></a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1">
+                <li><a>Home</a></li>
+                    <li><a class="text-gray-500 ">Services</a></li>
+                    <li><a class="text-gray-500 ">Cases</a></li>
+                    <li><a class="text-gray-500 ">Blog</a></li>
+                    <li><a class="text-gray-500 ">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end">
+                <a class="btn bg-legal-color text-white">Free Consultation</a>
+            </div>
+        </div>
+
+        <section class="my-5 relative bg-cover bg-no-repeat bg-center h-[600px] flex items-center justify-center text-center rounded-lg" style="background-image: url('images/banner.png');">
+            <div class="absolute inset-0 bg-black opacity-60 rounded-xl"></div>
+
+            <div class="relative z-10 p-6 text-white max-w-4xl mx-auto">
+                <h1 class="eb-garamond-font text-4xl md:text-6xl font-semibold mb-5 drop-shadow-lg">We Provide Effective Legal Solutions</h1>
+                <p class="text-lg mb-10 max-w-lg mx-auto">There are many variations of passages of lorem ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+            
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 px-4 sm:px-0">
+                    <input type="text" placeholder="Search your services" class="w-full md:w-auto flex-1 px-6 py-4 rounded-md text-base bg-white focus:outline-none focus:ring-2 focus:ring-white text-gray-800">
+                    <button class="w-full md:w-auto px-8 py-4 rounded-md bg-legal-color text-white font-semibold">Search</button>
+                </div>
+             </div>
+        </section>
+    </header>
+    <main class="lg:mx-35">
+        <section class="my-40 mx-auto">
+             <h2 class="text-center text-4xl font-semibold eb-garamond-font mb-4">The Legal Practice Area</h2>
+             <p class="text-gray-500 text-center text-base font-normal md:px-36">There are many variations of passages of 
+                Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+             <div class="my-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0">
+                <div class="flex flex-col items-center text-center py-8 px-6 bg-white ">
+                    <img class="w-13 mb-5" src="images/business.png" alt="">
+                    <h4 class="font-semibold text-2xl eb-garamond-font mb-3">Business Law</h4>
+                    <p class="text-gray-500 font-normal mb-5">We guide your business through all legal challenges and transactions..</p>
+                    <a><img src="images/Frame.png" alt=""></a>
+                </div>
+
+
+                <div class="flex flex-col items-center text-center py-8 px-6 bg-linear-to-t from-gray-500 to-gray-50 border shadow-lg">
+                    <img class="w-13 mb-5" src="images/criminal.png" alt="">
+                    <h4 class="font-semibold text-2xl eb-garamond-font mb-3">Criminal Law</h4>
+                    <p class="text-gray-500 font-normal mb-5">Offering a vigorous legal defense for all your criminal cases.</p>
+                    <a><img src="images/Frame.png" alt=""></a>
+                </div>
+
+
+
+                <div class="flex flex-col items-center text-center py-8 px-6 bg-white ">
+                    <img class="w-13 mb-5" src="images/child.png" alt="">
+                    <h4 class="font-semibold text-2xl eb-garamond-font mb-3">Child Support</h4>
+                    <p class="text-gray-500 font-normal mb-5">Ensuring fair child support arrangements and family financial stability.</p>
+                    <a><img src="images/Frame.png" alt=""></a>
+                </div>
+
+
+
+                <div class="flex flex-col items-center text-center py-8 px-6 bg-white border-t-2 ">
+                    <img class="w-13 mb-5" src="images/education.png" alt="">
+                    <h4 class="font-semibold text-2xl eb-garamond-font mb-3">Education Law</h4>
+                    <p class="text-gray-500 font-normal mb-5">We protect your rights regarding student and family education concerns.</p>
+                    <a><img src="images/Frame.png" alt=""></a>
+                </div>
+
+
+
+                <div class="flex flex-col items-center text-center py-8 px-6 bg-white border-l-2 border-r-2">
+                    <img class="w-13 mb-5" src="images/divorce.png" alt="">
+                    <h4 class="font-semibold text-2xl eb-garamond-font mb-3">Divorce Law</h4>
+                    <p class="text-gray-500 font-normal mb-5"> Compassionate legal support for sensitive divorce proceedings and family</p>
+                    <a><img src="images/Frame.png" alt=""></a>
+                </div>
+
+
+
+                <div class="flex flex-col items-center text-center py-8 px-6 bg-white border-t-2">
+                    <img class="w-13 mb-5" src="images/tax.png" alt="">
+                    <h4 class="font-semibold text-2xl eb-garamond-font mb-3">Tax Law</h4>
+                    <p class="text-gray-500 font-normal mb-5">We help you navigate complex tax laws for financial peace of mind.</p>
+                    <a><img src="images/Frame.png" alt=""></a>
+                </div>
+             </div>   
+        </section>
+
+        <section class="my-40 mx-auto">
+            <h2 class="text-center text-4xl font-semibold eb-garamond-font mb-4">What Our Client Say</h2>
+             <p class="text-gray-500 text-center text-base font-normal md:px-36">There are many variations of passages of 
+                Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+
+
+                <div class="mt-8">
+                    <div class="carousel w-full rounded-md">
+                        <div id="slide1" class="carousel-item relative w-full flex flex-col items-center justify-center p-8 bg-black bg-opacity-70 text-white">
+                            <div class="absolute inset-0 bg-cover bg-center -z-10" style="background-image: url('images/slider-1.jpg');"></div>
+                            <div class="max-w-xl text-center">
+                                <div class="avatar online mb-4">
+                                    <div class="w-24 rounded-full">
+                                        <img src="images/user-1.png" />
+                                    </div>
+                                </div>
+                                <h3 class="text-xl font-bold eb-garamond-font">Kauser Hossen</h3>
+                                <p class="text-sm text-gray-400">Front End Developer</p>
+                                <p class="mt-4">Contrary to popular belief, Lorem Ipsum 
+                                    is not simply random text. It has roots in a piece of 
+                                    classical Latin literature from 45 BC, making it over 
+                                    2000 years old. Richard McClintock, a Latin professor 
+                                    at Hampden-Sydney College in Virginia, consectetur.</p>
+                                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                    <a href="#slide3" class="btn btn-circle bg-black">❮</a>
+                                    <a href="#slide2" class="btn btn-circle bg-black">❯</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="slide2" class="carousel-item relative w-full flex flex-col items-center justify-center p-8 bg-black bg-opacity-70 text-white">
+                            <div class="absolute inset-0 bg-cover bg-center -z-10" style="background-image: url('images/slider-2.jpg');"></div>
+                            <div class="max-w-xl text-center">
+                                <div class="avatar online mb-4">
+                                    <div class="w-24 rounded-full">
+                                        <img src="images/user-2.png" />
+                                    </div>
+                                </div>
+                                <h3 class="text-xl font-bold eb-garamond-font">Rohima Begum</h3>
+                                <p class="text-sm text-gray-400">Sr. UI UX Designer</p>
+                                <p class="mt-4">Contrary to popular belief, Lorem Ipsum 
+                                    is not simply random text. It has roots in a piece of 
+                                    classical Latin literature from 45 BC, making it over 
+                                    2000 years old. Richard McClintock, a Latin professor 
+                                    at Hampden-Sydney College in Virginia, consectetur.</p>
+                                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                    <a href="#slide1" class="btn btn-circle bg-black">❮</a>
+                                    <a href="#slide3" class="btn btn-circle bg-black">❯</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="slide3" class="carousel-item relative w-full flex flex-col items-center justify-center p-8 bg-black bg-opacity-70 text-white">
+                            <div class="absolute inset-0 bg-cover bg-center -z-10" style="background-image: url('images/slider-3.jpg');"></div>
+                            <div class="max-w-xl text-center">
+                                <div class="avatar online mb-4">
+                                    <div class="w-24 rounded-full">
+                                        <img src="images/user-3.png" />
+                                    </div>
+                                </div>
+                                <h3 class="text-xl font-bold eb-garamond-font">Jorina Begum</h3>
+                                <p class="text-sm text-gray-400">jr. UI UX Designer</p>
+                                <p class="mt-4">Contrary to popular belief, Lorem Ipsum 
+                                    is not simply random text. It has roots in a piece of 
+                                    classical Latin literature from 45 BC, making it over 
+                                    2000 years old. Richard McClintock, a Latin professor 
+                                    at Hampden-Sydney College in Virginia, consectetur.</p>
+                                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                    <a href="#slide2" class="btn btn-circle bg-black">❮</a>
+                                    <a href="#slide1" class="btn btn-circle bg-black">❯</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+        </section>
+
+        <!-- <section class="my-40 mx-auto">
+            <h2 class="text-center text-4xl font-semibold eb-garamond-font mb-4">Frequently Asked Any Questions</h2>
+             <p class="text-gray-500 text-center text-base font-normal md:px-36 mb-8">There are many variations of passages of 
+                Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+
+            <div class="flex flex-col md:flex-row items-center justify-center p-8 bg-gray-100">
+                <div class="w-full md:w-1/2 max-w-lg mb-8 md:mb-0 md:mr-8">
+                    
+                    <div class="collapse collapse-plus bg-white mb-2 shadow-sm rounded-lg">
+                        <input type="radio" name="my-accordion-3" checked="checked" /> 
+                        <div class="collapse-title text-xl font-medium">
+                            1. Are application fee waivers available?
+                        </div>
+                        <div class="collapse-content"> 
+                            <p>There are many variations of passages of Lorem Ipsum available, 
+                            but the majority have suffered alteration in some form, by injected humour.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="collapse collapse-plus bg-white mb-2 shadow-sm rounded-lg">
+                        <input type="radio" name="my-accordion-3" /> 
+                        <div class="collapse-title text-xl font-medium">
+                            2. What are the admission requirements?
+                        </div>
+                        <div class="collapse-content"> 
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum, temporibus!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="collapse collapse-plus bg-white mb-2 shadow-sm rounded-lg">
+                        <input type="radio" name="my-accordion-3" /> 
+                        <div class="collapse-title text-xl font-medium">
+                            3. Can I apply for financial aid?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Yes, financial aid is available for eligible students. 
+                            You can find more information on our website.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="collapse collapse-plus bg-white mb-2 shadow-sm rounded-lg">
+                        <input type="radio" name="my-accordion-3" /> 
+                        <div class="collapse-title text-xl font-medium">
+                            4. When will I hear back about my application?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Application decisions are typically sent out 
+                            within 4-6 weeks after the application deadline.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-1/2 flex justify-center items-center">
+                    <img src="images/faq.png" alt="Person thinking with a large question mark" class="max-w-full h-auto">
+                </div>
+            </div>    
+        </section> -->
+
+        <section class="my-40 mx-auto">
+            <h2 class="text-center text-4xl font-semibold eb-garamond-font mb-4">Contact With Us</h2>
+            <p class="text-gray-500 text-center text-base font-normal md:px-36 mb-8">There are many variations of passages of 
+                Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+            
+            <div class="flex flex-col  lg:flex-row lg:justify-center  gap-12 mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 mx-auto">
+                    <div class="flex flex-col items-center text-center bg-gray-100 py-8 px-8 rounded-none border border-b-gray-600">
+                        <img class="mb-5" src="images/address.png" alt="">
+                        <h4 class="font-semibold text-xl mb-4">Address</h4>
+                        <h6 class="font-normal text-gray-500 text-xs ">A108 Adam Street,<br>New York, NY 535022</h6>
+                    </div>
+                    <div class="flex flex-col items-center text-center bg-gray-100 py-8 px-8 rounded-none border border-l-gray-600">
+                        <img class="mb-5" src="images/call.png" alt="">
+                        <h4 class="font-semibold text-xl mb-4">Call Us</h4>
+                        <h6 class="font-normal text-gray-500 text-xs ">+88 01750 00 00 00<br>+88 01750 00 00 00</h6>
+                    </div>
+                    <div class="flex flex-col items-center text-center bg-gray-100 py-8 px-8 rounded-none border border-r-gray-600">
+                        <img class="mb-5" src="images/email.png" alt="">
+                        <h4 class="font-semibold text-xl mb-4">Email Us</h4>
+                        <h6 class="font-normal text-gray-500 text-xs ">info@gmail.com<br>info@gmail.com</h6>
+                    </div>
+                    <div class="flex flex-col items-center text-center bg-gray-100 py-8 px-8 rounded-none border border-t-gray-600">
+                        <img class="mb-5 w-10" src="images/tax.png" alt="">
+                        <h4 class="font-semibold text-xl mb-4">Working Hours</h4>
+                        <h6 class="font-normal text-gray-500 text-xs ">Mon-Fri: 9AM to 5PM<br>Sunday: 9AM to 1 PM</h6>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:w-[600px] md:h-[90px] mx-auto">
+                    <input type="text" placeholder="Your Nmae" class="input bg-gray-100 mb-8 py-7 px-7" />
+                    <input type="text" placeholder="Your Email" class="input bg-gray-100 mb-8 py-7 px-7" />
+                    <input type="text" class="input bg-gray-100 mb-8 py-7 px-7" placeholder="Subject" list="browsers" />
+                        <datalist id="browsers">
+                            <option value="Chrome"></option>
+                            <option value="Firefox"></option>
+                            <option value="Safari"></option>
+                            <option value="Opera"></option>
+                            <option value="Edge"></option>
+                        </datalist>
+                    <textarea placeholder="Your Message" class="textarea textarea-xl bg-gray-100 mb-8 py-7 px-7"></textarea>
+                    <button class="btn btn-wide mb-8 py-7 px-7 bg-legal-color text-white max-w-80">Send Message</button>
+                </div>
+            </div>    
+        </section>
+    </main>
+    
+    <footer class=" bg-black">
+        <div class="text-base-content p-15 text-gray-400 footer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mx-auto">
+            <nav>
+                <h6 class="footer-title flex inline items-center font-semibold text-xl text-white mb-4 eb-garamond-font"><img class="w-8" src="images/business.png" alt=""> Justice</h6>
+                <p class="font-normal text-xs">There are many variations of passages of Lorem Ipsum 
+                    available, but the majority have suffered alteration in some form, by injected humour.</p>
+            </nav>
+            <nav>
+                <h6 class="footer-title font-medium text-xl text-white eb-garamond-font">Usefull Link</h6>
+                <a class="link link-hover font-normal text-xs">Homes</a>
+                <a class="link link-hover font-normal text-xs">About Us</a>
+                <a class="link link-hover font-normal text-xs">Cases</a>
+                <a class="link link-hover font-normal text-xs">Blog</a>
+                <a class="link link-hover font-normal text-xs">Contact Us</a>
+            </nav>
+            <nav>
+                <h6 class="footer-title font-medium text-xl text-white eb-garamond-font">Contact Now</h6>
+                <a class="link link-hover font-normal text-xs">555 4th 5t NW, Washington<br>DC 20530, United States</a>
+                <a class="link link-hover font-normal text-xs">+88 01750 000 000<br>+88 01750 000 000</a>
+                <a class="link link-hover font-normal text-xs">info@gmail.com<br>info@gmail.com</a>
+            </nav>
+            <form>
+                <h6 class="footer-title font-medium text-xl text-white mb-2 eb-garamond-font">Subscribe</h6>
+                <p class="font-normal text-xs mb-3">Subscribe for our latest & Articles.<br>
+                    We Won’t Give You Spam Mails</p>
+                <fieldset class="w-80">
+                <label></label>
+                <div class="join">
+                    <input
+                    type="text"
+                    placeholder="Email Address"
+                    class="input input-bordered join-item p-5" />
+                    <button class="btn btn-primary join-item"><img src="images/Frame.png" alt=""></button>
+                </div>
+                </fieldset>
+            </form>
+        </div>
+    </footer>
+</body>
+</html>
